@@ -1,8 +1,7 @@
-# Agentic OS→ Vercel Workflow conversion (Gateway + Autonomous Daemon)
-
-This repo is a **serverless-friendly** “1:1 conversion” starter that keeps the same UI conventions
+# Agentic Enterprise Middleware
+This repo is a **serverless-friendly** “middleware” starter that keeps the same UI conventions
 (**Telegram**, **WhatsApp Cloud API**, **Textbelt SMS**) while replacing the always-on daemon with:
-
+Enterprises need secure oauth and multitenancy
 - **One public Gateway route**: `app/api/claw/route.ts`
 - **Durable queues + autonomy** using **Workflow DevKit** (`"use workflow"` / `"use step"`)
 - **Composio** for integrations (optional, filterable)
